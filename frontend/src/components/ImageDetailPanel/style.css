@@ -1,0 +1,144 @@
+.image-detail-panel {
+  width: 400px;
+  height: 100%;
+  background: #fff;
+  border-left: 1px solid #d1d9e0;
+  display: flex;
+  flex-direction: column;
+  padding: 20px;
+  overflow-y: auto;
+  flex-shrink: 0;
+}
+
+.detail-panel-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 16px;
+}
+
+.detail-panel-date {
+  color: #656d76;
+  font-size: 13px;
+}
+
+.detail-panel-actions {
+  display: flex;
+  gap: 16px;
+}
+
+.detail-panel-actions .anticon {
+  font-size: 16px;
+  color: #656d76;
+  cursor: pointer;
+  transition: color 0.2s;
+}
+
+.detail-panel-actions .anticon:hover {
+  color: #0969da;
+}
+
+.detail-panel-thumbs {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+}
+
+.detail-panel-thumb {
+  width: 64px;
+  height: 64px;
+  border-radius: 8px;
+  overflow: hidden;
+  cursor: pointer;
+  border: 2px solid transparent;
+  transition: all 0.2s;
+  flex-shrink: 0;
+}
+
+.detail-panel-thumb:hover {
+  border-color: #54aeff;
+}
+
+.detail-panel-thumb.active {
+  border-color: #7c3aed;
+  box-shadow: 0 0 0 2px rgba(124, 58, 237, 0.2);
+}
+
+.detail-panel-thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.detail-panel-section {
+  margin-bottom: 16px;
+}
+
+.detail-panel-label {
+  font-size: 13px;
+  color: #656d76;
+  margin-bottom: 8px;
+}
+
+.detail-panel-prompt {
+  color: #1f2328;
+  font-size: 14px;
+  line-height: 1.6;
+  word-break: break-word;
+}
+
+.detail-panel-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+.detail-panel-tags .ant-tag {
+  margin: 0;
+  background: #f6f8fa;
+  border: 1px solid #d1d9e0;
+  color: #656d76;
+  font-size: 12px;
+  padding: 2px 8px;
+  border-radius: 4px;
+}
+
+.detail-panel-ai-btn {
+  width: 100%;
+  margin-bottom: 16px;
+  border: 1px dashed #7c3aed;
+  color: #7c3aed;
+  background: transparent;
+}
+
+.detail-panel-ai-btn:hover {
+  background: rgba(124, 58, 237, 0.05) !important;
+  border-color: #7c3aed !important;
+  color: #7c3aed !important;
+}
+
+.detail-panel-bottom-actions {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+  margin-top: auto;
+}
+
+.detail-panel-bottom-actions .ant-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  height: 40px;
+  border: 1px solid #d1d9e0;
+  border-radius: 8px;
+  color: #1f2328;
+  font-size: 13px;
+}
+
+.detail-panel-bottom-actions .ant-btn:hover {
+  border-color: #0969da;
+  color: #0969da;
+}
